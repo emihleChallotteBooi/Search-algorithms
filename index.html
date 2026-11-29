@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Search</title>
+<meta name="description" content="Pick the right search algorithm for the problem in front of you.">
+<script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('ws-theme')) === 'light' ? 'light' : 'dark'; } catch (e) { document.documentElement.dataset.theme = 'dark'; }</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Permanent+Marker&family=Quicksand:wght@500;600;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="shreds" aria-hidden="true"></div>
+<header class="top">
+  <button id="joke" class="joke" type="button" title="Another one"></button>
+  <nav aria-label="Main">
+    <a href="#line">Algorithms</a>
+    <a href="#choose">Choose</a>
+    <a href="#compare">Compare</a>
+    <a href="#lab">Lab</a>
+    <a href="#practice">Practice</a>
+    <button id="theme" class="theme" type="button">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="foot">
+  <div class="foot-joke">
+  <p class="foot-line">No path was guaranteed optimal in the making of this page.</p>
+  <p>The shredded paper is pseudocode that ran out of memory. Built for choosing the right search.</p>
+  </div>
+  <p class="bug"><a href="https://github.com/emihleChallotteBooi/Search-algorithms/issues/new?body=%2A%2AIs%20this%20a%20bug%20or%20an%20idea%3F%2A%2A%0A%0A%0A%2A%2AWhat%20happened%2C%20or%20what%20would%20you%20like%20to%20add%3F%2A%2A%0A%0A%0A%2A%2AWhich%20page%3F%20%28Algorithms%2C%20Choose%2C%20Compare%2C%20Lab%2C%20Practice%29%2A%2A%0A%0A%0A%2A%2AFor%20a%20bug%3A%20steps%20to%20see%20it%2C%20and%20your%20browser%2A%2A%0A%0A" target="_blank" rel="noopener noreferrer">Bug Report?</a><span>Found a bug or want to add something?</span></p>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/daily.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/problems.js"></script>
+<script src="js/advisor.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
